@@ -1,0 +1,16 @@
+{
+    "name": "zhuxiaojin/dy-sdk-php",
+    "description": "douyin sdk",
+    "autoload": {
+        "psr-4": {
+            "Zhuxiaojin\\DySdkPhp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "zhuxiaojin",
+            "email": "910194413@qq.com"
+        }
+    ],
+    "require": {}
+}

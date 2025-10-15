@@ -1,0 +1,25 @@
+<?php
+
+//auto generated code
+class WaveRuleConfigs
+{
+
+	public $time_type;
+
+	public $wave_id;
+
+	public $day;
+
+	public $detail_id;
+
+	public $capacity;
+
+	public $warehouse_info;
+
+	public $cutoff_time_hms;
+
+	public $wave_type;
+
+	public $address_list;
+
+}
